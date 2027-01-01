@@ -1,4 +1,4 @@
-I'm Alden. I make desktop apps, websites and tools, and I play guitar.
+I make apps, websites and tools. I play guitar too.
 
 - [Align](https://align.engineering): a desktop app for debugging microcontroller boards. [Download](https://github.com/alden4444/align-releases/releases/latest)
 - [Hangar](https://hangar.ink): turns photos you love into a design style
